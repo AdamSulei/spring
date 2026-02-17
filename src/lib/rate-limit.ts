@@ -15,11 +15,11 @@ const store = new Map<string, RateLimitEntry>();
 if (typeof setInterval !== "undefined") {
   setInterval(() => {
     const now = Date.now();
-    for (const [key, entry] of store.entries()) {
+    store.forEach((entry, key) => {
       if (now >= entry.resetAt) {
         store.delete(key);
       }
-    }
+    });
   }, 5 * 60 * 1000);
 }
 

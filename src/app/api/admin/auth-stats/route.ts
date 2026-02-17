@@ -8,7 +8,7 @@ import { successResponse, errorResponse, handleApiError } from "@/lib/api-utils"
  * Returns authentication and security KPIs.
  * Requires admin/owner role on at least one project.
  */
-export async function GET(request: NextRequest) {
+export async function GET(_request: NextRequest) {
   try {
     // Verify the user is authenticated
     const supabase = createClient();
@@ -37,7 +37,7 @@ export async function GET(request: NextRequest) {
 
     // Get total user count
     const {
-      data: { users },
+      data: { users: _initialCheck },
       error: usersError,
     } = await adminClient.auth.admin.listUsers({ perPage: 1, page: 1 });
 

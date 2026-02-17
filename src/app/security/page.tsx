@@ -50,7 +50,7 @@ interface AuthStats {
 }
 
 export default function SecurityPage() {
-  const { t } = useTranslation("common");
+  const { t: _t } = useTranslation("common");
   const [stats, setStats] = useState<AuthStats | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -99,13 +99,6 @@ export default function SecurityPage() {
   }
 
   if (!stats) return null;
-
-  const scoreColor =
-    stats.security.score >= 80
-      ? "text-emerald-600 dark:text-emerald-400"
-      : stats.security.score >= 60
-      ? "text-amber-600 dark:text-amber-400"
-      : "text-red-600 dark:text-red-400";
 
   const scoreBg =
     stats.security.score >= 80

@@ -17,7 +17,7 @@ jest.mock("next/navigation", () => ({
 
 // Mock react-i18next
 jest.mock("react-i18next", () => ({
-  useTranslation: (ns?: string) => ({
+  useTranslation: (_ns?: string) => ({
     t: (key: string) => key,
     i18n: {
       language: "he",
