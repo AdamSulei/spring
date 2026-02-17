@@ -32,6 +32,13 @@ interface FeatureOption {
   title: string;
 }
 
+const priorityLabels: Record<string, string> = {
+  urgent: "דחופה",
+  high: "גבוהה",
+  medium: "בינונית",
+  low: "נמוכה",
+};
+
 const COLUMNS: { id: TaskStatus; labelKey: string }[] = [
   { id: "todo", labelKey: "columns.todo" },
   { id: "in_progress", labelKey: "columns.in_progress" },
@@ -49,10 +56,12 @@ export default function KanbanPage() {
   const [dialogOpen, setDialogOpen] = useState(false);
   const [editingTask, setEditingTask] = useState<Task | null>(null);
 
-  // Feature filter state
+  // Filter state
   const [features, setFeatures] = useState<FeatureOption[]>([]);
   const [filterFeatureId, setFilterFeatureId] = useState<string>("");
+  const [filterPriority, setFilterPriority] = useState<string>("");
   const [showFilterDropdown, setShowFilterDropdown] = useState(false);
+  const [showPriorityDropdown, setShowPriorityDropdown] = useState(false);
 
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 8 } }),
@@ -105,8 +114,9 @@ export default function KanbanPage() {
     (status: TaskStatus) =>
       tasks
         .filter((t) => t.status === status)
+        .filter((t) => !filterPriority || t.priority === filterPriority)
         .sort((a, b) => a.position - b.position),
-    [tasks]
+    [tasks, filterPriority]
   );
 
   const handleDragStart = (event: DragStartEvent) => {
@@ -147,15 +157,17 @@ export default function KanbanPage() {
     if (!activeTask) return;
     const updatedTask = tasks.find((t) => t.id === activeTask.id);
     if (updatedTask && updatedTask.status !== activeTask.status) {
-      // Save status change to API
+      // Save status change to API (optimistic — already updated in UI)
       try {
         await fetch(`/api/tasks/${updatedTask.id}`, {
           method: "PATCH",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ status: updatedTask.status }),
         });
+        showToast("success", t("task.statusChanged"));
       } catch (err) {
         console.error("Failed to update task status:", err);
+        showToast("error", t("task.saveError"));
         // Revert on error
         setTasks((prev) =>
           prev.map((t) =>
@@ -335,6 +347,56 @@ export default function KanbanPage() {
               </div>
             )}
           </div>
+          {/* Priority Filter */}
+          <div className="relative">
+            <Button
+              variant={filterPriority ? "default" : "outline"}
+              size="sm"
+              onClick={() => {
+                setShowPriorityDropdown(!showPriorityDropdown);
+                setShowFilterDropdown(false);
+              }}
+            >
+              <Filter className="h-4 w-4 ml-2" />
+              {filterPriority ? priorityLabels[filterPriority] : t("filters.byPriority")}
+            </Button>
+            {filterPriority && (
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setFilterPriority("");
+                  setShowPriorityDropdown(false);
+                }}
+                className="absolute -top-1 -left-1 h-4 w-4 rounded-full bg-red-500 text-white flex items-center justify-center text-[10px]"
+              >
+                <X className="h-3 w-3" />
+              </button>
+            )}
+            {showPriorityDropdown && (
+              <div className="absolute z-50 top-full mt-1 right-0 w-48 rounded-lg border border-surface-200 bg-white shadow-lg dark:border-surface-700 dark:bg-surface-800">
+                <button
+                  className={`w-full text-right px-3 py-2 text-sm hover:bg-surface-100 dark:hover:bg-surface-700 ${
+                    !filterPriority ? "bg-primary-50 text-primary-600 dark:bg-primary-900/20 dark:text-primary-400" : ""
+                  }`}
+                  onClick={() => { setFilterPriority(""); setShowPriorityDropdown(false); }}
+                >
+                  {t("filters.allPriorities")}
+                </button>
+                {(["urgent", "high", "medium", "low"] as const).map((p) => (
+                  <button
+                    key={p}
+                    className={`w-full text-right px-3 py-2 text-sm hover:bg-surface-100 dark:hover:bg-surface-700 ${
+                      filterPriority === p ? "bg-primary-50 text-primary-600 dark:bg-primary-900/20 dark:text-primary-400" : ""
+                    }`}
+                    onClick={() => { setFilterPriority(p); setShowPriorityDropdown(false); }}
+                  >
+                    {priorityLabels[p]}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
           <Button size="sm" onClick={handleCreateTask}>
             <Plus className="h-4 w-4 ml-2" />
             {t("task.newTask")}

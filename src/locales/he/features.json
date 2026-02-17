@@ -1,21 +1,53 @@
 {
   "title": "ניהול פיצ'רים",
+  "subtitle": "פיצ'רים בפרויקט",
   "newFeature": "פיצ'ר חדש",
   "editFeature": "עריכת פיצ'ר",
   "featureDetails": "פרטי פיצ'ר",
+  "searchPlaceholder": "חיפוש פיצ׳רים...",
   "fields": {
     "title": "שם הפיצ'ר",
+    "titlePlaceholder": "הזן שם פיצ׳ר...",
     "description": "תיאור",
+    "descriptionPlaceholder": "תיאור הפיצ׳ר (אופציונלי)...",
     "status": "סטטוס",
     "priority": "עדיפות",
     "progress": "התקדמות",
-    "tags": "תגיות",
-    "estimate": "הערכת מאמץ",
-    "tasks": "משימות מקושרות",
+    "tags": "תגיות (מופרדות בפסיק)",
+    "estimate": "הערכת זמן",
+    "estimatePlaceholder": "לדוגמה: 4h, 1d, 2w",
+    "tasks": "משימות",
     "prds": "מסמכי PRD"
   },
+  "statuses": {
+    "planning": "תכנון",
+    "in_development": "בפיתוח",
+    "completed": "הושלם",
+    "archived": "בארכיון"
+  },
+  "priorities": {
+    "low": "נמוכה",
+    "medium": "בינונית",
+    "high": "גבוהה",
+    "urgent": "דחופה"
+  },
   "empty": {
-    "title": "אין פיצ'רים עדיין",
+    "title": "עדיין אין פיצ'רים",
     "description": "צור את הפיצ'ר הראשון שלך כדי להתחיל"
+  },
+  "actions": {
+    "create": "יצירה",
+    "update": "עדכון",
+    "cancel": "ביטול",
+    "delete": "מחיקה",
+    "confirmDelete": "לחץ שוב לאישור מחיקה"
+  },
+  "toast": {
+    "created": "הפיצ'ר נוצר בהצלחה",
+    "updated": "הפיצ'ר עודכן",
+    "deleted": "הפיצ'ר נמחק",
+    "createError": "שגיאה ביצירת הפיצ'ר",
+    "updateError": "שגיאה בעדכון הפיצ'ר",
+    "deleteError": "שגיאה במחיקת הפיצ'ר"
   }
 }

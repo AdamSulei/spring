@@ -33,7 +33,8 @@
     "updated": "המשימה עודכנה בהצלחה",
     "deleted": "המשימה נמחקה",
     "saveError": "שגיאה בשמירת המשימה",
-    "deleteError": "שגיאה במחיקת המשימה"
+    "deleteError": "שגיאה במחיקת המשימה",
+    "statusChanged": "סטטוס המשימה עודכן"
   },
   "filters": {
     "all": "הכל",
@@ -41,7 +42,8 @@
     "noFeatures": "אין פיצ'רים",
     "myTasks": "המשימות שלי",
     "byFeature": "לפי פיצ'ר",
-    "byPriority": "לפי עדיפות"
+    "byPriority": "לפי עדיפות",
+    "allPriorities": "כל העדיפויות"
   },
   "priorities": {
     "low": "נמוכה",

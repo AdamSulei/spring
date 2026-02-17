@@ -2,13 +2,18 @@
   "title": "מסמכי PRD",
   "newPrd": "PRD חדש",
   "editPrd": "עריכת PRD",
+  "totalDocs": "מסמכים סה\"כ",
+  "searchPlaceholder": "חיפוש מסמכי PRD...",
+  "noFeature": "ללא פיצ׳ר",
   "fields": {
     "name": "שם המסמך",
+    "namePlaceholder": "הזן שם מסמך PRD...",
     "type": "סוג",
-    "content": "תוכן",
+    "content": "תוכן (Markdown)",
+    "contentPlaceholder": "כתוב את תוכן ה-PRD כאן...",
     "version": "גרסה",
     "status": "סטטוס",
-    "feature": "פיצ'ר מקושר"
+    "feature": "שיוך לפיצ׳ר"
   },
   "types": {
     "frontend": "Frontend",
@@ -29,7 +34,36 @@
   },
   "templates": {
     "title": "תבניות",
+    "showTemplates": "בחר מתבנית",
+    "hideTemplates": "הסתר תבניות",
+    "loading": "טוען תבניות...",
+    "noTemplates": "אין תבניות זמינות",
     "system": "תבניות מערכת",
     "custom": "תבניות מותאמות"
+  },
+  "actions": {
+    "create": "יצירה",
+    "update": "עדכון",
+    "cancel": "ביטול",
+    "delete": "מחיקה",
+    "confirmDelete": "מחיקת PRD",
+    "export": "ייצוא"
+  },
+  "autoSave": {
+    "saving": "שומר...",
+    "saved": "נשמר"
+  },
+  "empty": {
+    "title": "עדיין אין מסמכי PRD",
+    "description": "צור מסמך PRD ראשון"
+  },
+  "toast": {
+    "created": "מסמך PRD נוצר בהצלחה",
+    "updated": "המסמך עודכן",
+    "deleted": "המסמך נמחק",
+    "exported": "המסמך יוצא בהצלחה",
+    "createError": "שגיאה ביצירת המסמך",
+    "updateError": "שגיאה בעדכון המסמך",
+    "deleteError": "שגיאה במחיקת המסמך"
   }
 }

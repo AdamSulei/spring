@@ -1,6 +1,15 @@
 {
   "title": "מיינדמפ",
+  "subtitle": "מפת החשיבה האינטראקטיבית של הפרויקט",
   "newMindmap": "מיינדמפ חדש",
+  "loading": "טוען מיינדמפ...",
+  "empty": "המיינדמפ ריק",
+  "emptyAction": "הוסף צומת ראשון",
+  "selectProject": "יש לבחור פרויקט תחילה",
+  "stats": {
+    "nodes": "צמתים",
+    "edges": "קישורים"
+  },
   "toolbar": {
     "addNode": "הוסף צומת",
     "addEdge": "הוסף קישור",
@@ -8,6 +17,7 @@
     "zoomIn": "הגדל",
     "zoomOut": "הקטן",
     "fitView": "התאם לתצוגה",
+    "refresh": "רענן",
     "export": "ייצוא",
     "undo": "בטל",
     "redo": "שחזר"
@@ -21,5 +31,29 @@
     "editContent": "ערוך תוכן",
     "collapse": "כווץ",
     "expand": "הרחב"
+  },
+  "dialog": {
+    "addTitle": "הוסף צומת חדש",
+    "editTitle": "ערוך צומת",
+    "titleField": "כותרת",
+    "titlePlaceholder": "שם הצומת...",
+    "typeField": "סוג",
+    "contentField": "תוכן (אופציונלי)",
+    "contentPlaceholder": "הערות, תיאור...",
+    "add": "הוסף",
+    "save": "שמור",
+    "cancel": "ביטול"
+  },
+  "confirm": {
+    "deleteNode": "האם למחוק צומת זה? כל הקישורים שלו יימחקו גם.",
+    "retry": "נסה שוב"
+  },
+  "toast": {
+    "nodeCreated": "הצומת נוצר בהצלחה",
+    "nodeUpdated": "הצומת עודכן",
+    "nodeDeleted": "הצומת נמחק",
+    "edgeCreated": "הקישור נוצר",
+    "edgeDeleted": "הקישור נמחק",
+    "error": "שגיאה בפעולה"
   }
 }

@@ -46,6 +46,8 @@ export function TaskCard({ task, onEdit, onDelete }: TaskCardProps) {
     <div
       ref={setNodeRef}
       style={style}
+      role="listitem"
+      aria-label={`${task.title} — ${priority.label}`}
       className={cn(
         "group rounded-lg border border-surface-200 bg-white p-3 shadow-sm transition-all hover:shadow-md dark:border-surface-700 dark:bg-surface-800",
         isDragging && "opacity-50 shadow-lg ring-2 ring-primary-500"
@@ -56,7 +58,8 @@ export function TaskCard({ task, onEdit, onDelete }: TaskCardProps) {
         <button
           {...attributes}
           {...listeners}
-          className="cursor-grab active:cursor-grabbing p-0.5 -m-0.5 rounded hover:bg-surface-100 dark:hover:bg-surface-700 opacity-0 group-hover:opacity-100 transition-opacity"
+          aria-label={`גרור משימה: ${task.title}`}
+          className="cursor-grab active:cursor-grabbing p-0.5 -m-0.5 rounded hover:bg-surface-100 dark:hover:bg-surface-700 opacity-0 group-hover:opacity-100 transition-opacity focus:opacity-100"
         >
           <GripVertical className="h-4 w-4 text-surface-400" />
         </button>

@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { X, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useTranslation } from "react-i18next";
 import type { Feature, FeatureStatus, Priority } from "@/types";
 
 interface FeatureDialogProps {
@@ -21,6 +22,7 @@ export function FeatureDialog({
   onSave,
   onDelete,
 }: FeatureDialogProps) {
+  const { t } = useTranslation("features");
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
   const [priority, setPriority] = useState<Priority>("medium");
@@ -73,7 +75,7 @@ export function FeatureDialog({
         <Dialog.Content className="fixed z-50 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-lg rounded-xl border border-surface-200 bg-white p-6 shadow-xl dark:border-surface-700 dark:bg-surface-800 animate-fade-in">
           <div className="flex items-center justify-between mb-6">
             <Dialog.Title className="text-lg font-semibold">
-              {feature ? "עריכת פיצ׳ר" : "פיצ׳ר חדש"}
+              {feature ? t("editFeature") : t("newFeature")}
             </Dialog.Title>
             <Dialog.Close asChild>
               <button className="rounded-md p-1.5 hover:bg-surface-100 dark:hover:bg-surface-700">
@@ -85,64 +87,64 @@ export function FeatureDialog({
           <div className="space-y-4">
             {/* Title */}
             <div>
-              <label className="block text-sm font-medium mb-1.5">שם הפיצ׳ר</label>
+              <label className="block text-sm font-medium mb-1.5">{t("fields.title")}</label>
               <input
                 type="text"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 className="w-full h-9 rounded-lg border border-surface-200 bg-white px-3 text-sm outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 dark:border-surface-600 dark:bg-surface-900 dark:text-surface-200"
                 dir="rtl"
-                placeholder="הזן שם פיצ׳ר..."
+                placeholder={t("fields.titlePlaceholder")}
               />
             </div>
 
             {/* Description */}
             <div>
-              <label className="block text-sm font-medium mb-1.5">תיאור</label>
+              <label className="block text-sm font-medium mb-1.5">{t("fields.description")}</label>
               <textarea
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
                 className="w-full rounded-lg border border-surface-200 bg-white px-3 py-2 text-sm outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 dark:border-surface-600 dark:bg-surface-900 dark:text-surface-200 min-h-[80px] resize-none"
                 dir="rtl"
-                placeholder="תיאור הפיצ׳ר (אופציונלי)..."
+                placeholder={t("fields.descriptionPlaceholder")}
               />
             </div>
 
             <div className="grid grid-cols-2 gap-4">
               {/* Priority */}
               <div>
-                <label className="block text-sm font-medium mb-1.5">עדיפות</label>
+                <label className="block text-sm font-medium mb-1.5">{t("fields.priority")}</label>
                 <select
                   value={priority}
                   onChange={(e) => setPriority(e.target.value as Priority)}
                   className="w-full h-9 rounded-lg border border-surface-200 bg-white px-3 text-sm outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 dark:border-surface-600 dark:bg-surface-900 dark:text-surface-200"
                 >
-                  <option value="low">נמוכה</option>
-                  <option value="medium">בינונית</option>
-                  <option value="high">גבוהה</option>
-                  <option value="urgent">דחופה</option>
+                  <option value="low">{t("priorities.low")}</option>
+                  <option value="medium">{t("priorities.medium")}</option>
+                  <option value="high">{t("priorities.high")}</option>
+                  <option value="urgent">{t("priorities.urgent")}</option>
                 </select>
               </div>
 
               {/* Status */}
               <div>
-                <label className="block text-sm font-medium mb-1.5">סטטוס</label>
+                <label className="block text-sm font-medium mb-1.5">{t("fields.status")}</label>
                 <select
                   value={status}
                   onChange={(e) => setStatus(e.target.value as FeatureStatus)}
                   className="w-full h-9 rounded-lg border border-surface-200 bg-white px-3 text-sm outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 dark:border-surface-600 dark:bg-surface-900 dark:text-surface-200"
                 >
-                  <option value="planning">תכנון</option>
-                  <option value="in_progress">בפיתוח</option>
-                  <option value="completed">הושלם</option>
-                  <option value="archived">בארכיון</option>
+                  <option value="planning">{t("statuses.planning")}</option>
+                  <option value="in_progress">{t("statuses.in_development")}</option>
+                  <option value="completed">{t("statuses.completed")}</option>
+                  <option value="archived">{t("statuses.archived")}</option>
                 </select>
               </div>
             </div>
 
             {/* Tags */}
             <div>
-              <label className="block text-sm font-medium mb-1.5">תגיות (מופרדות בפסיק)</label>
+              <label className="block text-sm font-medium mb-1.5">{t("fields.tags")}</label>
               <input
                 type="text"
                 value={tagsInput}
@@ -155,7 +157,7 @@ export function FeatureDialog({
 
             {/* Estimate */}
             <div>
-              <label className="block text-sm font-medium mb-1.5">הערכת זמן</label>
+              <label className="block text-sm font-medium mb-1.5">{t("fields.estimate")}</label>
               <input
                 type="text"
                 value={estimatedEffort}
@@ -181,17 +183,17 @@ export function FeatureDialog({
                 }
               >
                 <Trash2 className="h-4 w-4 ml-1" />
-                {confirmDelete ? "לחץ שוב לאישור מחיקה" : "מחיקה"}
+                {confirmDelete ? t("actions.confirmDelete") : t("actions.delete")}
               </Button>
             ) : (
               <div />
             )}
             <div className="flex items-center gap-3">
               <Button variant="outline" onClick={() => onOpenChange(false)}>
-                ביטול
+                {t("actions.cancel")}
               </Button>
               <Button onClick={handleSave} disabled={!title.trim()}>
-                {feature ? "עדכון" : "יצירה"}
+                {feature ? t("actions.update") : t("actions.create")}
               </Button>
             </div>
           </div>
