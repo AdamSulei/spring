@@ -1,0 +1,52 @@
+{
+  "appName": "Code Spring",
+  "appTagline": "עוזר פיתוח חכם בעברית",
+  "nav": {
+    "dashboard": "לוח בקרה",
+    "projects": "פרויקטים",
+    "kanban": "משימות",
+    "features": "פיצ'רים",
+    "mindmap": "מיינדמפ",
+    "prds": "מסמכי PRD",
+    "settings": "הגדרות",
+    "security": "אבטחה"
+  },
+  "actions": {
+    "create": "יצירה",
+    "edit": "עריכה",
+    "delete": "מחיקה",
+    "save": "שמירה",
+    "cancel": "ביטול",
+    "confirm": "אישור",
+    "search": "חיפוש",
+    "filter": "סינון",
+    "sort": "מיון",
+    "export": "ייצוא",
+    "import": "ייבוא",
+    "close": "סגירה",
+    "back": "חזרה",
+    "next": "הבא",
+    "previous": "הקודם",
+    "loading": "טוען...",
+    "noResults": "לא נמצאו תוצאות"
+  },
+  "status": {
+    "todo": "לביצוע",
+    "in_progress": "בתהליך",
+    "on_hold": "ממתין",
+    "done": "הושלם",
+    "planning": "תכנון",
+    "completed": "הושלם",
+    "archived": "בארכיון"
+  },
+  "priority": {
+    "low": "נמוכה",
+    "medium": "בינונית",
+    "high": "גבוהה",
+    "urgent": "דחופה"
+  },
+  "welcome": {
+    "title": "ברוכים הבאים ל-Code Spring",
+    "subtitle": "הפלטפורמה החכמה לניהול פרויקטי פיתוח בעברית"
+  }
+}

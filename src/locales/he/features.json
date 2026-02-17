@@ -1,0 +1,21 @@
+{
+  "title": "ניהול פיצ'רים",
+  "newFeature": "פיצ'ר חדש",
+  "editFeature": "עריכת פיצ'ר",
+  "featureDetails": "פרטי פיצ'ר",
+  "fields": {
+    "title": "שם הפיצ'ר",
+    "description": "תיאור",
+    "status": "סטטוס",
+    "priority": "עדיפות",
+    "progress": "התקדמות",
+    "tags": "תגיות",
+    "estimate": "הערכת מאמץ",
+    "tasks": "משימות מקושרות",
+    "prds": "מסמכי PRD"
+  },
+  "empty": {
+    "title": "אין פיצ'רים עדיין",
+    "description": "צור את הפיצ'ר הראשון שלך כדי להתחיל"
+  }
+}

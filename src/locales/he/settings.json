@@ -1,0 +1,76 @@
+{
+  "title": "הגדרות",
+  "subtitle": "ניהול הגדרות הפרויקט והפרופיל האישי",
+  "profile": {
+    "title": "פרופיל אישי",
+    "email": "אימייל",
+    "displayName": "שם תצוגה",
+    "displayNamePlaceholder": "השם שלך...",
+    "avatarUrl": "כתובת תמונה (URL)",
+    "loading": "טוען פרופיל...",
+    "save": "שמור פרופיל",
+    "saved": "נשמר!",
+    "saveSuccess": "הפרופיל נשמר בהצלחה"
+  },
+  "password": {
+    "title": "שינוי סיסמה",
+    "newPassword": "סיסמה חדשה",
+    "newPasswordPlaceholder": "לפחות 6 תווים",
+    "confirmPassword": "אימות סיסמה",
+    "confirmPasswordPlaceholder": "הזן שוב את הסיסמה",
+    "change": "שנה סיסמה",
+    "changed": "הסיסמה שונתה!",
+    "minLength": "הסיסמה חייבת להכיל לפחות 6 תווים",
+    "mismatch": "הסיסמאות אינן תואמות",
+    "changeSuccess": "הסיסמה שונתה בהצלחה",
+    "changeError": "שגיאה בשינוי סיסמה"
+  },
+  "theme": {
+    "title": "ערכת נושא",
+    "light": "בהיר",
+    "dark": "כהה",
+    "system": "מערכת"
+  },
+  "project": {
+    "title": "הגדרות פרויקט",
+    "currentProject": "פרויקט נוכחי",
+    "projectName": "שם הפרויקט",
+    "description": "תיאור",
+    "save": "שמור הגדרות",
+    "saved": "נשמר!"
+  },
+  "members": {
+    "title": "חברי פרויקט",
+    "invite": "הזמן חבר חדש",
+    "emailPlaceholder": "אימייל של חבר...",
+    "inviteButton": "הזמן",
+    "inviteSuccess": "המשתמש הוזמן בהצלחה!",
+    "inviteError": "שגיאה בהזמנה",
+    "connectionError": "שגיאה בחיבור לשרת",
+    "loading": "טוען חברים...",
+    "empty": "אין חברים בפרויקט",
+    "you": "(אתה)",
+    "defaultName": "משתמש",
+    "removeTitle": "הסר חבר",
+    "removeConfirm": "האם אתה בטוח שברצונך להסיר חבר זה?",
+    "removeConfirmName": "האם אתה בטוח שברצונך להסיר את {{name}} מהפרויקט?",
+    "removedSuccess": "החבר הוסר בהצלחה",
+    "removeError": "שגיאה בהסרת חבר",
+    "searchPlaceholder": "חיפוש לפי שם...",
+    "allRoles": "כל התפקידים",
+    "roleChanged": "התפקיד שונה בהצלחה",
+    "roleChangeError": "שגיאה בשינוי תפקיד",
+    "joinedAt": "הצטרף ב-",
+    "roles": {
+      "owner": "בעלים",
+      "admin": "מנהל",
+      "editor": "עורך",
+      "viewer": "צופה"
+    },
+    "roleOptions": {
+      "viewer": "צופה",
+      "editor": "עורך",
+      "admin": "מנהל"
+    }
+  }
+}

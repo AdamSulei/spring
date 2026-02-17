@@ -1,0 +1,63 @@
+{
+  "title": "לוח משימות",
+  "totalTasks": "{{count}} משימות סה\"כ",
+  "columns": {
+    "todo": "לביצוע",
+    "in_progress": "בתהליך",
+    "on_hold": "ממתין",
+    "done": "הושלם"
+  },
+  "task": {
+    "newTask": "משימה חדשה",
+    "editTask": "עריכת משימה",
+    "deleteTask": "מחיקת משימה",
+    "title": "כותרת",
+    "titlePlaceholder": "הזן כותרת משימה...",
+    "description": "תיאור",
+    "descriptionPlaceholder": "הזן תיאור (אופציונלי)...",
+    "priority": "עדיפות",
+    "status": "סטטוס",
+    "estimate": "הערכת זמן",
+    "estimatePlaceholder": "לדוגמה: 4h, 1d, 2w",
+    "feature": "פיצ'ר",
+    "noFeature": "ללא פיצ'ר",
+    "assignee": "אחראי",
+    "unassigned": "לא הוקצה",
+    "createdAt": "נוצר ב",
+    "updatedAt": "עודכן ב",
+    "dragHint": "גרור כדי לשנות סטטוס",
+    "confirmDelete": "האם למחוק את המשימה?",
+    "noTasks": "אין משימות בעמודה זו",
+    "saved": "המשימה נשמרה בהצלחה",
+    "created": "המשימה נוצרה בהצלחה",
+    "updated": "המשימה עודכנה בהצלחה",
+    "deleted": "המשימה נמחקה",
+    "saveError": "שגיאה בשמירת המשימה",
+    "deleteError": "שגיאה במחיקת המשימה"
+  },
+  "filters": {
+    "all": "הכל",
+    "allFeatures": "כל הפיצ'רים",
+    "noFeatures": "אין פיצ'רים",
+    "myTasks": "המשימות שלי",
+    "byFeature": "לפי פיצ'ר",
+    "byPriority": "לפי עדיפות"
+  },
+  "priorities": {
+    "low": "נמוכה",
+    "medium": "בינונית",
+    "high": "גבוהה",
+    "urgent": "דחופה"
+  },
+  "statuses": {
+    "todo": "לביצוע",
+    "in_progress": "בתהליך",
+    "on_hold": "ממתין",
+    "done": "הושלם"
+  },
+  "actions": {
+    "create": "יצירה",
+    "update": "עדכון",
+    "cancel": "ביטול"
+  }
+}

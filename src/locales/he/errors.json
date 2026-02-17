@@ -1,0 +1,20 @@
+{
+  "general": "אירעה שגיאה, נסה שוב",
+  "network": "בעיית חיבור לרשת",
+  "notFound": "הדף לא נמצא",
+  "unauthorized": "אין הרשאה לצפות בדף זה",
+  "forbidden": "הגישה נדחתה",
+  "validation": {
+    "required": "שדה חובה",
+    "email": "אימייל לא תקין",
+    "minLength": "מינימום {{min}} תווים",
+    "maxLength": "מקסימום {{max}} תווים",
+    "passwordMismatch": "הסיסמאות אינן תואמות",
+    "invalidFormat": "פורמט לא תקין"
+  },
+  "auth": {
+    "invalidCredentials": "אימייל או סיסמה שגויים",
+    "emailExists": "אימייל כבר קיים במערכת",
+    "sessionExpired": "ההפעלה פגה, התחבר שוב"
+  }
+}

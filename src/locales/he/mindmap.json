@@ -1,0 +1,25 @@
+{
+  "title": "מיינדמפ",
+  "newMindmap": "מיינדמפ חדש",
+  "toolbar": {
+    "addNode": "הוסף צומת",
+    "addEdge": "הוסף קישור",
+    "delete": "מחק",
+    "zoomIn": "הגדל",
+    "zoomOut": "הקטן",
+    "fitView": "התאם לתצוגה",
+    "export": "ייצוא",
+    "undo": "בטל",
+    "redo": "שחזר"
+  },
+  "node": {
+    "primary": "ראשי",
+    "secondary": "משני",
+    "bridge": "גשר",
+    "tertiary": "שלישוני",
+    "editTitle": "ערוך כותרת",
+    "editContent": "ערוך תוכן",
+    "collapse": "כווץ",
+    "expand": "הרחב"
+  }
+}

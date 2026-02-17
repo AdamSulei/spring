@@ -1,0 +1,35 @@
+{
+  "title": "מסמכי PRD",
+  "newPrd": "PRD חדש",
+  "editPrd": "עריכת PRD",
+  "fields": {
+    "name": "שם המסמך",
+    "type": "סוג",
+    "content": "תוכן",
+    "version": "גרסה",
+    "status": "סטטוס",
+    "feature": "פיצ'ר מקושר"
+  },
+  "types": {
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Database",
+    "general": "כללי"
+  },
+  "statuses": {
+    "draft": "טיוטה",
+    "review": "בסקירה",
+    "approved": "מאושר",
+    "archived": "בארכיון"
+  },
+  "versions": {
+    "title": "היסטוריית גרסאות",
+    "compare": "השוואה",
+    "restore": "שחזור"
+  },
+  "templates": {
+    "title": "תבניות",
+    "system": "תבניות מערכת",
+    "custom": "תבניות מותאמות"
+  }
+}
